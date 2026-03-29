@@ -1,5 +1,5 @@
 # 💫 About Me
-Associate AI Engineer with hands-on experience in NLP, Generative AI, and machine learning projects. Skilled in developing and 
+AI Engineer with hands-on experience in NLP, Generative AI, and machine learning projects. Skilled in developing and 
 integrating AI models, including document understanding (OCR), RAG pipelines, and reinforcement learning with human 
 feedback (RLHF). Experienced in data preprocessing, annotation, model training, and evaluation using Python, PyTorch, and 
 Hugging Face Transformers. Certified Oracle Generative AI Professional, with additional experience in frontend 
